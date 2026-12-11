@@ -7,6 +7,7 @@ import main
 t = main.TEXT
 print(f"chars={len(t)} bytes={len(t.encode())}")
 assert 1 <= len(t) <= 160, "gate 1..160 chars"
+assert len(t) == 103, "pinned length: buckets + named artifact, no padding (revise)"
 assert t.strip(), "not only whitespace"
 lower = t.lower()
 assert lower.startswith("deployed the new sign-in page,"), "shipped bucket first, named object"
